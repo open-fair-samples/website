@@ -15,14 +15,14 @@ This project is funded by the U.S. National Science Foundation under the Findabl
 ```
 ├── index.html                    (Homepage — project summary, team, deliverables)
 ├── styles.css                    (Shared stylesheet)
-├── project-overview/index.html   (Detailed project overview — placeholder)
-├── roadmaps/index.html           (Four community roadmaps)
+├── project-overview/index.html   (Detailed project overview)
+├── community-advisory-panel/index.html (Community advisory panel)
 ├── outputs/index.html            (Publications, modules, presentations)
 ├── get-involved/index.html       (How to participate)
 └── assets/
     ├── logos/                    (Project & partner logos)
     ├── team/                     (Team member photos)
-    └── images/                   (Diagrams, figures)
+    └── image_sampleecosystem.png (Sample ecosystem diagram)
 ```
 
 ## License
