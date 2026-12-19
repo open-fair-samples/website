@@ -187,89 +187,67 @@
     /* Team section styling */
     .team-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 30px;
-      margin-top: 30px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+      align-items: start;
     }
 
     .team-member {
       text-align: center;
-      padding: 20px;
-      background-color: #f9f9f9;
-      border-radius: 8px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-    .team-member:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    .team-member-photo,
+    .team-member-photo-placeholder {
+      display: block;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      border: 2px solid var(--primary, #2e7d5e);
+      box-sizing: border-box;
     }
 
     .team-member-photo {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
       object-fit: cover;
-      display: block;
-      margin: 0 auto 15px;
-      border: 3px solid var(--primary, #2e7d5e);
     }
 
     /* Placeholder when no photo is available */
     .team-member-photo-placeholder {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      margin: 0 auto 15px;
-      border: 3px solid var(--primary, #2e7d5e);
       background: #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2.5rem;
-      color: var(--muted, #64748b);
     }
 
     .team-member-name {
-      font-weight: bold;
-      font-size: 1.1em;
+      font-weight: 600;
+      font-size: 1em;
       color: #333;
-      margin-bottom: 5px;
+      margin-bottom: 2px;
     }
 
     .team-member-role {
       color: var(--primary, #2e7d5e);
       font-weight: 600;
-      margin-bottom: 5px;
+      font-size: 0.9em;
+      margin-bottom: 2px;
     }
 
     .team-member-affiliation {
       color: #666;
-      font-size: 0.9em;
+      font-size: 0.85em;
     }
 
-    /* Smaller, quieter card for former team members */
-    .team-member--minor {
-      background-color: transparent;
-    }
-
+    /* Quieter card for former team members */
     .team-member--minor .team-member-photo {
-      width: 100px;
-      height: 100px;
-      border-width: 2px;
       border-color: #cbd5e1;
     }
 
     .team-member--minor .team-member-name {
-      font-size: 1em;
-      font-weight: 600;
       color: #555;
     }
 
     .team-member--minor .team-member-role {
       color: #666;
       font-weight: normal;
-      font-size: 0.95em;
     }
 
     /* Stakeholder diagram area */
@@ -314,7 +292,11 @@
       }
 
       .team-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .team-member:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
       }
     }
   </style>
@@ -437,10 +419,6 @@
 
     <section>
       <h2>Project Team</h2>
-      <p>
-        The Open and FAIR Samples project team:
-      </p>
-
       <div class="team-grid">
         <div class="team-member">
           <img src="assets/team/andrea-thomer.png"
