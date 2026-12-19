@@ -8,7 +8,9 @@ Live site: https://open-fair-samples.github.io/website
 
 This project is funded by the U.S. National Science Foundation under the Findable Accessible Interoperable Reusable Open Science (FAIROS) program. The project develops four community roadmaps — with researchers, data repositories, sample repositories, and scholarly publishers — to advance the adoption of persistent identifiers and leading metadata practices for scientific samples.
 
-**PI:** Natalie H. Raia | **Co-PI:** Andrea K. Thomer | University of Arizona
+**PI:** Andrea K. Thomer | University of Arizona
+
+Former PI: Natalie H. Raia (now at U.S. National Science Foundation)
 
 ## Structure
 
