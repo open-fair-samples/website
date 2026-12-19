@@ -79,11 +79,22 @@
     .tag-publishers    { background: #f3e8f8; color: #5e2f75; border-color: #dcc4ea; }
     .tag-info-sci      { background: #fbe6e6; color: #7f2525; border-color: #efc0c0; }
 
-    .tag-nsf {
-      background: #003b71;
-      color: #fff;
-      border-color: #003b71;
-      letter-spacing: 0.04em;
+    .nsf-mark {
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .nsf-logo {
+      height: 26px;
+      width: auto;
+      display: block;
+    }
+
+    .nsf-logo-inline {
+      display: inline-block;
+      height: 22px;
+      vertical-align: middle;
+      margin: 0 2px;
     }
 
     /* Collapsible abstract */
@@ -189,7 +200,7 @@
 
       <div class="tag-legend">
         Tags show which stakeholder communities in the sample data ecosystem were in the audience.
-        <span class="tag tag-nsf">NSF</span> marks talks given to NSF-supported groups.
+        <img src="../assets/logos/nsf.png" alt="NSF logo" class="nsf-logo nsf-logo-inline"> marks talks given to NSF-supported groups.
         <ul class="tags" aria-label="Stakeholders present">
           <li class="tag tag-researchers">Researchers</li>
           <li class="tag tag-data-repos">Data repositories</li>
@@ -203,7 +214,7 @@
         <h3>On the Road to Adoption: Sample Persistent Identifiers in the Research Ecosystem</h3>
         <div class="meta">Raia, N. &amp; Thomer, A. | CI Compass FAIR Data and AI Topical Working Group | September 3, 2026</div>
         <ul class="tags" aria-label="Stakeholders present">
-          <li class="tag tag-nsf" title="NSF-supported group">NSF</li>
+          <li class="nsf-mark" title="NSF-supported group"><img src="../assets/logos/nsf.png" alt="NSF" class="nsf-logo"></li>
           <li class="tag tag-data-repos">Data repositories</li>
           <li class="tag tag-info-sci">Information scientists &amp; librarians</li>
         </ul>
@@ -253,7 +264,7 @@
         <h3>Scientific Sample Stewardship in the Research Lifecycle: Strategies for Archiving and Sharing Sample Metadata</h3>
         <div class="meta">Thomer, A. &amp; Raia, N. | LTER Information Managers Meeting | February 9, 2026</div>
         <ul class="tags" aria-label="Stakeholders present">
-          <li class="tag tag-nsf" title="NSF-supported group">NSF</li>
+          <li class="nsf-mark" title="NSF-supported group"><img src="../assets/logos/nsf.png" alt="NSF" class="nsf-logo"></li>
           <li class="tag tag-data-repos">Data repositories</li>
           <li class="tag tag-info-sci">Information scientists &amp; librarians</li>
         </ul>
