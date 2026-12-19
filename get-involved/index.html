@@ -14,10 +14,6 @@
       margin: 2rem 0;
     }
 
-    .involve-card--full {
-      grid-column: 1 / -1;
-    }
-
     @media (max-width: 600px) {
       .involve-grid {
         grid-template-columns: 1fr;
@@ -64,6 +60,18 @@
     .involve-card a.cta-link:hover {
       background: var(--secondary, #1f6fb2);
     }
+
+    /* Date notice: looks like a label, not a button, since it links nowhere */
+    .involve-card .cta-note {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 8px 16px;
+      border: 1px solid var(--primary, #2e7d5e);
+      color: var(--primary, #2e7d5e);
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9em;
+    }
   </style>
 </head>
 
@@ -99,25 +107,15 @@
     </section>
 
     <div class="involve-grid">
-      <div class="involve-card involve-card--full">
-        <div class="icon">&#x1F4E7;</div>
-        <h3>Join the FAIR and Open Samples Mailing List</h3>
-        <p>
-          Complete this short engagement form to receive occasional updates about project progress, opportunities to join webinars, data repository hackathons,
-          our researcher sample management program, or focus groups. Updates will be quarterly frequency or less.
-        </p>
-        <!-- TODO: Replace with your mailing list link -->
-        <a href="#" class="cta-link">Sign Up &rarr;</a>
-      </div>
-
       <div class="involve-card">
         <div class="icon">&#x1F4BB;</div>
         <h3>Attend a Data Repository Hackathon</h3>
         <p>
           Work to integrate support for sample persistent identifiers in your data repository at one of our virtual or in person hackathons.
+          Our next hackathon is co-located with the
+          <a href="https://www.esipfed.org/meetings/">ESIP July 2027 Meeting</a> in Buffalo, New York.
         </p>
-        <!-- TODO: Replace with event registration link -->
-        <a href="#" class="cta-link">Coming Fall 2026</a>
+        <span class="cta-note">July 18&ndash;19, 2027 &middot; Buffalo, NY</span>
       </div>
 
       <div class="involve-card">
@@ -126,8 +124,7 @@
         <p>
           Receive training and support for organizing you or your department's sample collections and sample data.
         </p>
-        <!-- TODO: Replace with event registration link -->
-        <a href="#" class="cta-link">Applications open Fall 2026</a>
+        <span class="cta-note">Applications opening Spring 2027</span>
       </div>
     </div>
 
@@ -158,7 +155,6 @@
         </li>
         <li>
           Andrea K. Thomer – University of Arizona –
-          <!-- TODO: Add Andrea Thomer's email address -->
           <a href="mailto:athomer@arizona.edu">athomer@arizona.edu</a>
         </li>
       </ul>
