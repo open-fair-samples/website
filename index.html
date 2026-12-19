@@ -210,6 +210,7 @@
       height: 150px;
       border-radius: 50%;
       object-fit: cover;
+      display: block;
       margin: 0 auto 15px;
       border: 3px solid var(--primary, #2e7d5e);
     }
@@ -245,6 +246,30 @@
     .team-member-affiliation {
       color: #666;
       font-size: 0.9em;
+    }
+
+    /* Smaller, quieter card for former team members */
+    .team-member--minor {
+      background-color: transparent;
+    }
+
+    .team-member--minor .team-member-photo {
+      width: 100px;
+      height: 100px;
+      border-width: 2px;
+      border-color: #cbd5e1;
+    }
+
+    .team-member--minor .team-member-name {
+      font-size: 1em;
+      font-weight: 600;
+      color: #555;
+    }
+
+    .team-member--minor .team-member-role {
+      color: #666;
+      font-weight: normal;
+      font-size: 0.95em;
     }
 
     /* Stakeholder diagram area */
@@ -427,15 +452,6 @@
         </div>
 
         <div class="team-member">
-          <img src="assets/team/natalie-raia.png"
-               alt="Natalie H. Raia"
-               class="team-member-photo">
-          <div class="team-member-name">Natalie H. Raia</div>
-          <div class="team-member-role">Former Principal Investigator<br>Designated Campus Colleague</div>
-          <div class="team-member-affiliation">University of Arizona</div>
-        </div>
-
-        <div class="team-member">
           <img src="assets/team/mac-borozan.png"
                alt="Mac Borozan"
                class="team-member-photo">
@@ -457,6 +473,15 @@
           <div class="team-member-photo-placeholder" role="img" aria-label="Photo of Benjamin Mohler coming soon"></div>
           <div class="team-member-name">Benjamin Mohler</div>
           <div class="team-member-role">PhD Student</div>
+          <div class="team-member-affiliation">University of Arizona</div>
+        </div>
+
+        <div class="team-member team-member--minor">
+          <img src="assets/team/natalie-raia.png"
+               alt="Natalie H. Raia"
+               class="team-member-photo">
+          <div class="team-member-name">Natalie H. Raia</div>
+          <div class="team-member-role">Collaborator (former PI)</div>
           <div class="team-member-affiliation">University of Arizona</div>
         </div>
       </div>
